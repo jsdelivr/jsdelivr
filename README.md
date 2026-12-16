@@ -373,12 +373,12 @@ To avoid abuse, access to purge is given after an email request (for now - d@jsd
 
 Purging clears CDN caches only. It does not affect exact-version links and does not delete files from our permanent storage.
 
-Content removal
+Content removal and abuse reporting
 ---
 
 We do not accept removal requests simply because a package or version was unpublished, deleted upstream, or is no longer needed. We may restrict content for serious security or legal reasons supported by clear evidence.
 
-Report serious security or legal concerns privately to [legal@jsdelivr.com](mailto:legal@jsdelivr.com), with affected URLs and supporting evidence. Please do not open public issues for these reports.
+Report serious security, abuse, or legal concerns privately to [legal@jsdelivr.com](mailto:legal@jsdelivr.com), with affected URLs and supporting evidence. Please do not open public issues for these reports.
 
 Custom CDN Hosting
 ---
